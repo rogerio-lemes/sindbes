@@ -4,6 +4,7 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 import TangaraVideos from '@/components/parceiros/TangaraVideos'
 import {
   Waves, Sun, Users, Baby, BadgeCheck, CreditCard, Phone, MapPin, MessageCircle,
+  Trees, Droplets, Puzzle, Tent, UtensilsCrossed, Music, Trophy, Clock, Calendar,
   ArrowRight, Globe, Sparkles, type LucideIcon,
 } from 'lucide-react'
 
@@ -113,6 +114,75 @@ export default function ClubeTangaraPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Números do clube */}
+      <section className="px-4 pb-14">
+        <div className="max-w-[1100px] mx-auto rounded-3xl bg-gradient-to-r from-primary-dark to-secondary text-white grid grid-cols-2 md:grid-cols-4 divide-white/15 md:divide-x">
+          {[
+            { n: '160 mil m²', t: 'de área de clube' },
+            { n: '60 mil m²', t: 'de mata preservada' },
+            { n: '8', t: 'piscinas' },
+            { n: '46 anos', t: 'de história' },
+          ].map(x => (
+            <div key={x.t} className="text-center py-7 px-3">
+              <p className="text-2xl md:text-3xl font-bold">{x.n}</p>
+              <p className="text-xs md:text-sm text-white/80 mt-1">{x.t}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Estrutura */}
+      <section className="max-w-[1100px] mx-auto px-4 pb-16">
+        <div className="text-center mb-10">
+          <span className="text-xs font-semibold uppercase tracking-widest text-secondary">O Clube da Família</span>
+          <h2 className="text-2xl md:text-4xl font-bold mt-2 bicolor-title">Estrutura do <span>Tangará</span></h2>
+        </div>
+        <div className="grid md:grid-cols-3 gap-5">
+          <div className="md:col-span-2 md:row-span-2 rounded-3xl p-8 text-white bg-gradient-to-br from-sky-500 to-primary-dark shadow-lg flex flex-col justify-end min-h-[260px]">
+            <Waves className="w-10 h-10 mb-4" />
+            <h3 className="text-2xl md:text-3xl font-bold">Mar de Minas</h3>
+            <p className="text-white/90 mt-2 max-w-md leading-relaxed">
+              A maior piscina de ondas de Minas Gerais, com praia de areia para aproveitar o sol como se estivesse no litoral.
+            </p>
+          </div>
+          {[
+            { t: 'Toboáguas e parque aquático', d: 'Descidas e piscinas para todas as idades.', icon: Droplets },
+            { t: 'Espaço Kids', d: 'Área pensada para a diversão das crianças.', icon: Puzzle },
+            { t: 'Bangalôs', d: 'Na piscina de ondas, com hidromassagem e frigobar, para até 9 pessoas.', icon: Tent },
+            { t: 'Mata e alamedas', d: 'Natureza preservada para caminhar e descansar.', icon: Trees },
+            { t: 'Gastronomia', d: 'Restaurante aos domingos, lanchonete, açaí na piscina e feijoada no último domingo do mês.', icon: UtensilsCrossed },
+            { t: 'Música e torneios', d: 'Música ao vivo nos fins de semana e torneios esportivos de verão.', icon: Music },
+          ].map(({ t, d, icon: Icon }, i) => (
+            <div key={t} className={`bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:-translate-y-1 hover:shadow-xl transition-all ${i === 5 ? 'md:col-span-3' : ''}`}>
+              <div className={`w-11 h-11 rounded-xl flex items-center justify-center mb-3 ${i % 2 ? 'bg-secondary/10 text-secondary' : 'bg-primary/10 text-primary'}`}>
+                <Icon className="w-5 h-5" />
+              </div>
+              <h3 className="font-bold text-text">{t}</h3>
+              <p className="text-sm text-gray-500 mt-1.5 leading-relaxed">{d}</p>
+            </div>
+          ))}
+        </div>
+
+        {/* Horário e endereço */}
+        <div className="grid sm:grid-cols-3 gap-4 mt-6">
+          <div className="flex gap-3 bg-bg-alt rounded-2xl p-5">
+            <Clock className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+            <div className="text-sm text-gray-600"><p className="font-semibold text-text">Terça a sexta</p>7h às 17h30</div>
+          </div>
+          <div className="flex gap-3 bg-bg-alt rounded-2xl p-5">
+            <Calendar className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+            <div className="text-sm text-gray-600"><p className="font-semibold text-text">Sábado, domingo e feriado</p>7h às 18h</div>
+          </div>
+          <div className="flex gap-3 bg-bg-alt rounded-2xl p-5">
+            <MapPin className="w-5 h-5 text-secondary shrink-0 mt-0.5" />
+            <div className="text-sm text-gray-600"><p className="font-semibold text-text">Endereço do clube</p>Rua das Perobas, 1000, Uberlândia/MG</div>
+          </div>
+        </div>
+        <p className="text-xs text-gray-400 text-center mt-3 flex items-center justify-center gap-1.5">
+          <Trophy className="w-3.5 h-3.5" /> Informações do site oficial do clube. Confira a agenda em clubetangara.com.br.
+        </p>
       </section>
 
       {/* Vídeos do clube */}
