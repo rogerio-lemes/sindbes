@@ -108,6 +108,26 @@ export default function ClubeTangaraPage() {
         </div>
       </section>
 
+      {/* Vídeos do clube */}
+      <section className="max-w-[1100px] mx-auto px-4 pb-16">
+        <h2 className="text-2xl md:text-4xl font-bold text-center bicolor-title mb-3">
+          Conheça o <span>Tangará Park Club</span>
+        </h2>
+        <p className="text-center text-gray-500 mb-8">Veja um pouco do que espera por você e sua família.</p>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-[900px] mx-auto">
+          {[1, 2, 3].map(n => (
+            <video
+              key={n}
+              src={`/videos/tangara/tangara-${n}.mp4`}
+              controls
+              playsInline
+              preload="metadata"
+              className="w-full aspect-[9/16] object-cover rounded-2xl shadow-lg bg-black"
+            />
+          ))}
+        </div>
+      </section>
+
       {/* Como aproveitar */}
       <section className="bg-bg-alt py-16 px-4">
         <div className="max-w-[1000px] mx-auto grid md:grid-cols-2 gap-8 items-start">
