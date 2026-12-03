@@ -45,7 +45,7 @@ function Video({ src, titulo, pose, atraso }: { src: string; titulo: string; pos
       <div className="animate-flutuar" style={{ animationDelay: atraso }}>
         <div className="group relative rounded-[2rem] p-1.5 bg-gradient-to-br from-primary via-sky-400 to-secondary shadow-2xl">
           <div className="relative rounded-[1.6rem] overflow-hidden bg-black aspect-[9/16]">
-            <video ref={ref} src={src} muted loop playsInline preload="metadata" className="w-full h-full object-cover" />
+            <video ref={ref} src={src} poster={src.replace(/.mp4$/, ".jpg")} muted loop playsInline preload="metadata" className="w-full h-full object-cover" />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 to-transparent" />
             <p className="absolute bottom-3 left-4 text-white text-sm font-semibold">{titulo}</p>
             <div className="absolute top-3 right-3 flex gap-2">

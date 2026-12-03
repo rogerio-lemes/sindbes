@@ -29,6 +29,30 @@ export const metadata: Metadata = {
   description:
     'Associados do Sindibes e colaboradores têm o Plano Familiar do Tangará Park Club em Uberlândia por R$ 103,90 ao mês, com filhos até 18 anos.',
   alternates: { canonical: CAMINHO },
+  openGraph: {
+    title: 'Tangará Park Club com condição especial para associados do Sindibes',
+    description: 'Plano Familiar por R$ 103,90/mês, com filhos até 18 anos. Piscina de ondas, toboáguas e lazer completo em Uberlândia.',
+    url: CAMINHO,
+    images: [{ url: '/videos/tangara/hero.jpg', width: 1280, height: 720 }],
+  },
+}
+
+const JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'Offer',
+  name: 'Plano Familiar Tangará Park Club para associados Sindibes',
+  price: '103.90',
+  priceCurrency: 'BRL',
+  eligibleCustomerType: 'Associados do Sindibes e colaboradores',
+  url: 'https://sindibes.com.br' + CAMINHO,
+  offeredBy: { '@type': 'Organization', name: 'Sindibes - Sindicato da Beleza' },
+  itemOffered: {
+    '@type': 'SportsActivityLocation',
+    name: 'Tangará Park Club',
+    url: 'https://clubetangara.com.br/',
+    address: { '@type': 'PostalAddress', streetAddress: 'Rua das Perobas, 1000', addressLocality: 'Uberlândia', addressRegion: 'MG', addressCountry: 'BR' },
+    openingHours: ['Tu-Fr 07:00-17:30', 'Sa-Su 07:00-18:00'],
+  },
 }
 
 const wa = (numero: string) => `https://wa.me/${numero}?text=${encodeURIComponent(MENSAGEM)}`
@@ -42,7 +66,7 @@ export default function ClubeTangaraPage() {
       <section className="relative isolate overflow-hidden text-white">
         <video
           src="/videos/tangara/hero.mp4"
-          autoPlay muted loop playsInline preload="auto" aria-hidden="true"
+          autoPlay muted loop playsInline preload="auto" aria-hidden="true" poster="/videos/tangara/hero.jpg"
           className="absolute inset-0 -z-20 w-full h-full object-cover"
         />
         <div className="absolute inset-0 -z-10 bg-black/65" />
@@ -247,6 +271,7 @@ export default function ClubeTangaraPage() {
       <p className="text-center text-xs text-gray-400 py-8 px-4">
         Valores informados pelo clube e sujeitos a alteração. Confirme as condições com os consultores.
       </p>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }} />
     </>
   )
 }
