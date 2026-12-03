@@ -133,6 +133,15 @@ export default function ClubeTangaraPage() {
         </div>
       </section>
 
+      {/* Vídeos do clube */}
+      <section className="max-w-[1100px] mx-auto px-4 pb-16">
+        <h2 className="text-2xl md:text-4xl font-bold text-center bicolor-title mb-3">
+          Conheça o <span>Tangará Park Club</span>
+        </h2>
+        <p className="text-center text-gray-500 mb-8">Veja um pouco do que espera por você e sua família.</p>
+        <TangaraVideos />
+      </section>
+
       {/* Estrutura */}
       <section className="max-w-[1100px] mx-auto px-4 pb-16">
         <div className="text-center mb-10">
@@ -183,15 +192,6 @@ export default function ClubeTangaraPage() {
         <p className="text-xs text-gray-400 text-center mt-3 flex items-center justify-center gap-1.5">
           <Trophy className="w-3.5 h-3.5" /> Informações do site oficial do clube. Confira a agenda em clubetangara.com.br.
         </p>
-      </section>
-
-      {/* Vídeos do clube */}
-      <section className="max-w-[1100px] mx-auto px-4 pb-16">
-        <h2 className="text-2xl md:text-4xl font-bold text-center bicolor-title mb-3">
-          Conheça o <span>Tangará Park Club</span>
-        </h2>
-        <p className="text-center text-gray-500 mb-8">Veja um pouco do que espera por você e sua família.</p>
-        <TangaraVideos />
       </section>
 
       {/* Como aproveitar */}
