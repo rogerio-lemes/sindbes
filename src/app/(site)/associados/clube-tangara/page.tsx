@@ -85,11 +85,11 @@ export default function ClubeTangaraPage() {
             Associados do Sindibes e seus colaboradores entram no clube com condição especial.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center mt-8">
-            <a href={wa(CONSULTORES[0].whatsapp)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white text-primary font-semibold px-7 py-3.5 rounded-xl shadow-lg hover:bg-accent transition">
-              <MessageCircle className="w-4 h-4" /> Quero aproveitar
+            <a href={wa(CONSULTORES[0].whatsapp)} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center justify-center gap-2 bg-white text-primary font-bold px-8 py-4 rounded-xl ring-2 ring-white shadow-[0_8px_30px_rgba(255,255,255,0.35)] hover:bg-primary hover:text-white hover:ring-primary hover:-translate-y-1 hover:scale-[1.03] hover:shadow-[0_14px_40px_rgba(46,158,141,0.65)] transition-all duration-300">
+              <MessageCircle className="w-5 h-5 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" /> Quero aproveitar
             </a>
-            <a href="https://clubetangara.com.br/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white/10 border border-white/40 text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-white/20 transition">
-              <Globe className="w-4 h-4" /> Conhecer o clube
+            <a href="https://clubetangara.com.br/" target="_blank" rel="noopener noreferrer" className="group inline-flex items-center justify-center gap-2 bg-white/15 backdrop-blur-md border-2 border-white/80 text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-white hover:text-secondary hover:border-white hover:-translate-y-1 hover:scale-[1.03] hover:shadow-[0_14px_40px_rgba(110,90,151,0.6)] transition-all duration-300">
+              <Globe className="w-5 h-5 transition-transform duration-500 group-hover:rotate-180" /> Conhecer o clube
             </a>
           </div>
         </div>
@@ -251,14 +251,14 @@ export default function ClubeTangaraPage() {
           <div className="bg-white rounded-3xl shadow-lg border border-gray-100 p-7 space-y-3">
             {CONSULTORES.map(c => (
               <a key={c.whatsapp} href={wa(c.whatsapp)} target="_blank" rel="noopener noreferrer"
-                className="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white font-semibold px-5 py-4 rounded-2xl transition">
-                <MessageCircle className="w-5 h-5" />
+                className="group flex items-center gap-3 bg-green-500 text-white font-bold px-5 py-4 rounded-2xl shadow-lg shadow-green-500/30 hover:bg-green-600 hover:-translate-y-1 hover:shadow-xl hover:shadow-green-500/50 transition-all duration-300">
+                <MessageCircle className="w-5 h-5 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110" />
                 <span className="flex-1">{c.display}</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1.5" />
               </a>
             ))}
-            <a href={`tel:+${CONSULTORES[0].whatsapp}`} className="flex items-center gap-3 border border-gray-200 hover:border-primary text-text font-semibold px-5 py-4 rounded-2xl transition">
-              <Phone className="w-5 h-5 text-primary" /> Ligar para o consultor
+            <a href={`tel:+${CONSULTORES[0].whatsapp}`} className="group flex items-center gap-3 border-2 border-primary/30 bg-white text-text font-bold px-5 py-4 rounded-2xl shadow-sm hover:bg-primary hover:border-primary hover:text-white hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300">
+              <Phone className="w-5 h-5 text-primary transition-all duration-300 group-hover:text-white group-hover:rotate-12" /> Ligar para o consultor
             </a>
             <div className="flex items-start gap-3 pt-3 text-sm text-gray-600">
               <MapPin className="w-5 h-5 text-secondary shrink-0" />
