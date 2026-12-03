@@ -182,7 +182,9 @@ export default function ClubeTangaraPage() {
           <h2 className="text-2xl md:text-4xl font-bold mt-2 bicolor-title">Estrutura do <span>Tangará</span></h2>
         </div>
         <div className="grid md:grid-cols-3 gap-5">
-          <div className="md:col-span-2 md:row-span-2 rounded-3xl p-8 text-white bg-gradient-to-br from-sky-500 to-primary-dark shadow-lg flex flex-col justify-end min-h-[260px]">
+          <div className="group relative isolate overflow-hidden md:col-span-2 md:row-span-2 rounded-3xl p-8 text-white bg-primary-dark shadow-lg flex flex-col justify-end min-h-[320px]">
+            <div className="absolute inset-0 -z-20 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" style={{ backgroundImage: 'url(/videos/tangara/mar-de-minas.jpg)' }} />
+            <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/80 via-black/35 to-sky-500/10" />
             <Waves className="w-10 h-10 mb-4" />
             <h3 className="text-2xl md:text-3xl font-bold">Mar de Minas</h3>
             <p className="text-white/90 mt-2 max-w-md leading-relaxed">
