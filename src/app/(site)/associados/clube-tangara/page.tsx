@@ -105,12 +105,15 @@ export default function ClubeTangaraPage() {
         </h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {DESTAQUES.map(({ titulo, texto, icon: Icon }, i) => (
-            <div key={titulo} className="group bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:-translate-y-1 hover:shadow-xl transition-all">
-              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-4 ${i % 2 ? 'bg-secondary/10 text-secondary' : 'bg-primary/10 text-primary'}`}>
+            <div key={titulo} className="group relative isolate overflow-hidden bg-white rounded-2xl border border-gray-100 shadow-sm p-6 hover:-translate-y-2 hover:shadow-2xl hover:border-transparent transition-all duration-500">
+              {/* Fundo escuro que sobe ao passar o mouse */}
+              <div className={`absolute inset-0 -z-10 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out bg-gradient-to-br ${i % 2 ? 'from-secondary-dark to-primary-dark' : 'from-primary-dark to-secondary-dark'}`} />
+              <Icon className="absolute -right-6 -bottom-6 w-28 h-28 -z-10 text-white/0 group-hover:text-white/10 transition-colors duration-500" />
+              <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-4 transition-all duration-500 group-hover:scale-110 group-hover:-rotate-6 group-hover:bg-white/15 group-hover:text-white ${i % 2 ? 'bg-secondary/10 text-secondary' : 'bg-primary/10 text-primary'}`}>
                 <Icon className="w-6 h-6" />
               </div>
-              <h3 className="font-bold text-text">{titulo}</h3>
-              <p className="text-sm text-gray-500 mt-2 leading-relaxed">{texto}</p>
+              <h3 className="font-bold text-text group-hover:text-white transition-colors duration-500">{titulo}</h3>
+              <p className="text-sm text-gray-500 mt-2 leading-relaxed group-hover:text-white/80 transition-colors duration-500">{texto}</p>
             </div>
           ))}
         </div>
