@@ -143,6 +143,8 @@ select option {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
+.animate-flutuar { animation: soft-float 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .animate-flutuar { animation: none; } }
 @keyframes live-blink {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.35; }

@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Breadcrumbs from '@/components/Breadcrumbs'
+import TangaraVideos from '@/components/parceiros/TangaraVideos'
 import {
   Waves, Sun, Users, Baby, BadgeCheck, CreditCard, Phone, MapPin, MessageCircle,
   ArrowRight, Globe, Sparkles, type LucideIcon,
@@ -114,18 +115,7 @@ export default function ClubeTangaraPage() {
           Conheça o <span>Tangará Park Club</span>
         </h2>
         <p className="text-center text-gray-500 mb-8">Veja um pouco do que espera por você e sua família.</p>
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-[900px] mx-auto">
-          {[1, 2, 3].map(n => (
-            <video
-              key={n}
-              src={`/videos/tangara/tangara-${n}.mp4`}
-              controls
-              playsInline
-              preload="metadata"
-              className="w-full aspect-[9/16] object-cover rounded-2xl shadow-lg bg-black"
-            />
-          ))}
-        </div>
+        <TangaraVideos />
       </section>
 
       {/* Como aproveitar */}
