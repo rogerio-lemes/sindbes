@@ -24,6 +24,7 @@ const PAGINAS_FIXAS: { caminho: string; prioridade: number; frequencia: Metadata
   { caminho: '/lei-salao-parceiro', prioridade: 0.9, frequencia: 'monthly' },
   { caminho: '/parceiros', prioridade: 0.8, frequencia: 'weekly' },
   { caminho: '/associados', prioridade: 0.8, frequencia: 'weekly' },
+  { caminho: '/associados/clube-tangara', prioridade: 0.8, frequencia: 'monthly' },
   { caminho: '/blog', prioridade: 0.7, frequencia: 'weekly' },
   { caminho: '/eventos', prioridade: 0.6, frequencia: 'weekly' },
   { caminho: '/contato', prioridade: 0.7, frequencia: 'yearly' },

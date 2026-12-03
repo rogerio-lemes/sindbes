@@ -7,7 +7,7 @@ import {
   // Institucional
   BookOpen, MessageSquare, GalleryHorizontal, Landmark, ScrollText, MapPinned,
   // Associados
-  Users, UserPlus, UserCheck,
+  Users, UserPlus, UserCheck, Waves,
   // Currículos
   FilePlus, Search, Briefcase, SearchCheck,
   // Serviços (keyword map)
@@ -35,6 +35,7 @@ const ASSOC_ICONS: Record<string, LucideIcon> = {
   'associados':          Users,
   'associados#novos':    UserPlus,
   'contato':             UserCheck,
+  'associados/clube-tangara': Waves,
 }
 
 const CURR_ICONS: Record<string, LucideIcon> = {

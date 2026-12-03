@@ -139,6 +139,7 @@ export const ASSOCIADOS_MENU = [
   { nome: 'Filiados', slug: 'associados' },
   { nome: 'Novos Associados', slug: 'associados#novos' },
   { nome: 'Seja um Filiado', slug: 'contato' },
+  { nome: 'Clube Tangará', slug: 'associados/clube-tangara' },
 ]
 
 export const CURRICULOS_MENU = [
