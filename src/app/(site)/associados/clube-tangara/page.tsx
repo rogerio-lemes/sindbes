@@ -39,7 +39,13 @@ export default function ClubeTangaraPage() {
 
       {/* Abertura */}
       <section className="relative isolate overflow-hidden text-white">
-        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-sky-500 via-primary to-secondary" />
+        <video
+          src="/videos/tangara/hero.mp4"
+          autoPlay muted loop playsInline preload="auto" aria-hidden="true"
+          className="absolute inset-0 -z-20 w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 -z-10 bg-black/65" />
+        <div className="absolute inset-0 -z-10 bg-gradient-to-br from-primary-dark/50 via-transparent to-secondary/50" />
         <div className="absolute -z-10 -top-24 -right-24 w-96 h-96 rounded-full bg-white/15 blur-3xl" />
         <div className="absolute -z-10 -bottom-32 -left-20 w-96 h-96 rounded-full bg-yellow-300/25 blur-3xl" />
         <div className="relative z-10 max-w-[1000px] mx-auto px-4 pt-14 pb-24 text-center">
