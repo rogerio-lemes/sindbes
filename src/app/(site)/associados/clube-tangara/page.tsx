@@ -33,7 +33,13 @@ export const metadata: Metadata = {
     title: 'Tangará Park Club com condição especial para associados do Sindibes',
     description: 'Plano Familiar por R$ 103,90/mês, com filhos até 18 anos. Piscina de ondas, toboáguas e lazer completo em Uberlândia.',
     url: CAMINHO,
-    images: [{ url: '/videos/tangara/hero.jpg', width: 1280, height: 720 }],
+    // Prévia do link (WhatsApp/Facebook): arte gerada por material/gerar-og-tangara.js
+    images: [{ url: 'https://sindibes.com.br/images/og/clube-tangara.jpg', width: 1200, height: 630, alt: 'Verão no Tangará Park Club: Plano Familiar por R$ 103,90/mês, exclusivo para associados do Sindibes' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Tangará Park Club com condição especial para associados do Sindibes',
+    images: ['https://sindibes.com.br/images/og/clube-tangara.jpg'],
   },
 }
 
